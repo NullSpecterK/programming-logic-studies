@@ -1,7 +1,6 @@
 # Estudos de Lógica de Programação — Visualg
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Lógica de programação · Algoritmos  
+**Categoria:** Lógica de programação · Algoritmos
 **Status:** Exercício introdutório
 
 ## Visão geral
@@ -22,5 +21,3 @@ O algoritmo contabiliza homens com mais de 18 anos e cabelo castanho, além de m
 ## Material
 
 O algoritmo original está preservado em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). Abra o conteúdo em um ambiente compatível com Visualg para testar.
-
-© 2026 Kaiky Yoshio Ono Marins.
